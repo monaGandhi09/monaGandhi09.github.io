@@ -183,7 +183,7 @@
 							href="https://twitter.com/monagandhi09"><i class="fab fa-1x fa-twitter mx-2"></i></a></span>
 					</div>
 					<p>Hi! I am a second year PhD student majoring in Computer Science at <b>The Ohio State University</b>, advised by <a class="" href="https://scholar.google.com/citations?user=2mjUsP8AAAAJ&hl=en">Prof. Srinivasan Parthasathy</a>. 
-						Over the summer of 2025, I interned at <b>Adobe Research</b> mentored by <a class="" href="https://sayannag.github.io/">Dr. Sayan Nag</a>.
+						After interning at <b>Adobe Research</b> with <a href="https://sayannag.github.io/">Dr. Sayan Nag</a> over Summer 2025, I returned to intern with <a href="https://research.adobe.com/person/nandakishore-kambhatla">Dr. Nandakishore Kambhatla</a> in Summer 2026, where I also had the opportunity to work with <a href="https://research.adobe.com/person/pannaga-shivaswamy/">Dr. Pannaga Shivaswamy</a> and <a href="https://research.adobe.com/person/aparna-garimella">Dr. Aparna Garimella</a>.
 						</p><p>I completed my Masters in Computer Science at University of Pennsylvania, where 
 						I was grateful to be guided by <a href="https://www.cis.upenn.edu/~myatskar/">Prof. Mark Yatskar</a>.
 						In the past, I have also had the opportunity to work with <a class="" href="https://ranjaykrishna.com/index.html">Prof. Ranjay Krishna</a> and <a class="" href="http://graphics.stanford.edu/~maneesh/">Prof. Maneesh Agrawala</a>.
@@ -192,7 +192,7 @@
 					</p>
 				</div>
 			</div>
-			<div class="row pt-5">
+			<div class="row pt-2">
 				<p>As increasingly powerful deep learning models in vision and language emerge, fundamental
 				questions like “What do the models actually learn?” and “What does the model base its predictions
 				on?” still persist. My long-term research goal is to build a robust and reliable model that would
@@ -210,6 +210,12 @@
 		<h3 class="mx-5">Updates and Achievements</h3>
 		<!-- <div class="scroll"> -->
 		<ul class=" mx-5 scroll">
+			<li class="bg-light">
+				<b>[June, 2026] </b> Presented <i>Through the PRISM</i> as an invited poster at the CVEU Workshop @ CVPR 2026.
+			</li>
+			<li class="bg-light">
+				<b>[May, 2026]</b> Returned to <b>Adobe Research</b> as a PhD Research Intern for Summer 2026.
+			</li>
 			<li class="bg-light">
 				<b>[Feb, 2026] </b> My work during the Adobe internship, <b>Through the PRISM: Principle-Aware, Interpretable, & Multi-Scale Evaluation of Visual Designs</b> has been accepted at CVPR 2026 Findings.
 			</li>
@@ -255,24 +261,24 @@
 			<li class="list-group-item bg-light">
 				<div class="row">
 					<div class="col-3 d-flex align-items-center justify-content-center">
-						<img class="img-fluid" src="asset/image/COMPASS.png" alt="COMPASS image">
+						<img class="img-fluid" src="asset/image/Scoda.png" alt="SCoDA image">
 					</div>
 					<div class="col-9">
-						<h5 class=''>Diagnosing the Sources of Compositional Failure in Vision-Language Models: A Controlled Analysis</h5>
+						<h5 class=''>Where Does Composition Break? Diagnosing Vision-Language Models One Primitive at a Time</h5>
 						<p><b><u>Mona Gandhi</u></b>, Cenk Merih Olcay, Kuan-Chieh Lo, Santiago Castro, Chris Myers, Srinivasan Parthasarathy</p>
-						<p><i>Under Review</i> — NeurIPS 2026</p>
+						<p><i>Under Review</i></p>
 						<p>
-							<a href="asset/pdf/COMPASS.pdf">[PDF]</a>
-							<a href="https://huggingface.co/datasets/Anon-compass/COMPASS">[Dataset]</a>
-							<a href="https://anonymous.4open.science/r/skill-comp-B276/">[Code]</a>
+							<a href="https://arxiv.org/pdf/2609.31456">[PDF]</a>
+							<a href="https://huggingface.co/datasets/Mona09/SCoDA">[Dataset]</a>
+							<a href="#">[Code]</a>
 						</p>
 						<p>
-							<span style="cursor: pointer;" data-toggle="collapse" data-target="#tldr-compass" aria-expanded="false" aria-controls="tldr-compass">
-								<span id="arrow-compass">▶</span> TL;DR
+							<span style="cursor: pointer;" data-toggle="collapse" data-target="#tldr-scoda" aria-expanded="false" aria-controls="tldr-scoda">
+								<span id="arrow-scoda">▶</span> TL;DR
 							</span>
 						</p>
-						<div class="collapse" id="tldr-compass">
-							<p>We introduce COMPASS, a controlled evaluation framework that diagnoses the sources of compositional failure in vision-language models. By comparing performance on composed vs. decomposed captions under matched perturbations, we directly quantify the cost of joint reasoning across 87K image-caption pairs. We find that compositional degradation reflects multiple separable factors: joint reasoning accounts for only part of the observed decline, while each skill degrades primarily under the weight of its own primitive count — a pattern we term self-load — across 274K image-caption pairs spanning object, attribute, and relation skills.</p>
+						<div class="collapse" id="tldr-scoda">
+							<p>We introduce SCoDA, a diagnostic benchmark that tests vision-language models on objects, attributes, and relations both one primitive at a time and within the full caption. This separates failing to recognize a primitive from losing it once it is composed, a cost we measure as the <i>integration gap</i>. Across 15 contrastive and generative models, we find that similar benchmark gains can hide very different integration costs, and that accuracy drops mainly as primitives of the same type pile up (<i>self-load</i>) rather than as captions mix types.</p>
 						</div>
 					</div>
 				</div>
@@ -288,8 +294,9 @@
 						<h5 id='top' class=''>Through the PRISM: Principle-Aware, Interpretable, & Multi-Scale Evaluation of Visual Designs</h5>
 						<p><b><u>Mona Gandhi</u></b>, Joseph KJ, Srinivasan Parthasathy, Sayan Nag</p>
 						<p>CVPR 2026 Findings</p>
+						<p>Invited Poster, CVEU Workshop @ CVPR 2026</p>
 					<p>
-						<a href="prism/static/Through the PRISM.pdf">[PDF]</a>
+						<a href="https://openaccess.thecvf.com/content/CVPR2026F/papers/Gandhi_Through_the_PRISM_Principle-Aware_Interpretable_and_Multi-Scale_Evaluation_of_Visual_CVPRF_2026_paper.pdf">[PDF]</a>
 						<a href="prism/">[Website]</a>
 						<a href="#">[Code]</a>
 					</p>
@@ -299,7 +306,7 @@
 						</span>
 					</p>
 					<div class="collapse" id="tldr-prism">
-						<p>PRISM is a benchmark and evaluation framework for interpretable assessment of visual design quality. Instead of producing a single opaque score, it evaluates layouts across key principles such as coherence, readability, contrast, alignment, and overlap using controlled perturbations of professional designs. Experiments show that existing multimodal models struggle to detect these targeted flaws and often fail to distinguish between different types of design issues. PRISM introduces principle-specific scorers and localizers that identify both what is wrong and where the problem occurs, enabling clear feedback and targeted design improvements.</p>
+						<p>We introduce PRISM, a benchmark that perturbs professional layouts to break one design principle at a time: coherence, readability, contrast, alignment, or overlap. We find that GPT-4o notices when a design gets worse but can't tell which principle broke, while smaller multimodal models barely notice at all. PRISM pairs lightweight per-principle scorers with a localiser that points to the exact elements at fault, and we show this feedback can guide targeted edits that fix the design.</p>
 					</div>
 					</div>
 			</li>
